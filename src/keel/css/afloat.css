@@ -1,0 +1,6 @@
+/* Overlay ink for the open-water scenes: the stage is mid-toned, so labels switch to deep ink. */
+.viewport.afloat .overline,.viewport.afloat .model-meta,.viewport.afloat .scene-button,.viewport.afloat .orbit-hint,.viewport.afloat .scale-mark,.viewport.afloat .tool-button,.viewport.afloat #hull-label{color:#24392f}
+.viewport.afloat .model-meta .divider{color:#24392f99}
+.viewport.afloat .scale-mark .rule{border-color:#24392f}
+.viewport.afloat .scale-mark .rule:after{background:#24392f}
+.viewport.afloat .tool-button:hover{background:#ffffff55}
